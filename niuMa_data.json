@@ -1,5 +1,6 @@
 {
-  "//": "daily_wage:每日工资, late_count:迟到次数, overtime_dinner_count:加班次数",
+  "//": "daily_wage: 每日工资, late_count: 迟到次数, overtime_dinner_count: 加班次数",
+  "//": "start_date: 实习开始时间,last_ot_checked_workday: 昨天的工作时间(主要用于是否询问昨天加班了，用昨天是否为工作日来判断)，last_late_check_date: 上次的检查时间",
   "daily_wage": 120,
   "last_late_check_date": "2026-07-28",
   "last_ot_checked_workday": "2026-07-27",
