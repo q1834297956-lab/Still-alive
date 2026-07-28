@@ -1,0 +1,12 @@
+{
+  "//": "daily_wage:每日工资, late_count:迟到次数, overtime_dinner_count:加班次数",
+  "daily_wage": 120,
+  "last_late_check_date": "2026-07-28",
+  "last_ot_checked_workday": "2026-07-27",
+  "late_count": 0,
+  "overtime_dinner_count": 1,
+  "start_date": "2026-07-22",
+  "today_is_overtime": false
+}
+
+
